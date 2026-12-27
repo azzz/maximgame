@@ -2,7 +2,8 @@
 
 - **Status:** Draft. Not an approved specification.
 - **Last updated:** 2026-12-27.
-- **Decisions behind it:** [MX-003](decisions.md#documentation-and-process).
+- **Decisions behind it:** [MX-003](decisions.md#documentation-and-process),
+  [MX-004, MX-005](decisions.md#engine-and-stack).
 - **Sources:** the prototype artifact «Брат «Максим»»,
   <https://claude.ai/artifact/N4piL87XCWGEMZycHGSdS7>, version
   `1798368685-60b2`, read 2026-12-27 by an agent, not checked by hand. Numbers
@@ -115,11 +116,10 @@ fallbacks while they load.
 One `index.html` with inline CSS and JS, three.js r128 from a CDN, and the
 audio files next to it. All geometry is built in code from boxes, cylinders
 and extrusions merged into a few meshes with per-face colours. There are no
-textures besides canvas-drawn ones.
+textures besides canvas-drawn ones. The project ports it to TypeScript, Vite
+and a current three.js release (MX-004).
 
 ## Open questions
 
-1. Does the project keep the prototype's stack (one HTML file, three.js r128
-   from a CDN) or move to a build with modules?
-2. Do the prototype's audio files and their licences carry over as they are?
-3. Which prototype numbers are final balance and which were placeholders?
+1. Do the prototype's audio files and their licences carry over as they are?
+2. Which prototype numbers are final balance and which were placeholders?

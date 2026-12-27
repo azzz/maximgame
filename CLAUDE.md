@@ -4,6 +4,14 @@
 1990s Moscow. The player fires a Maxim gun from the boot of a hatchback at the
 cars chasing it. See [docs/concept.md](docs/concept.md).
 
+## Repository
+
+- The repository is `git@github.com:azzz/maximgame.git`.
+- Use the GitHub CLI `gh` for issues, pull requests and CI runs. Start a branch
+  for an issue with `gh issue develop <number> --name <branch> --checkout`.
+- Run every check with `npm test` (MX-007). Commands are in
+  [README.md](README.md).
+
 ## Documentation
 
 | What | Where |

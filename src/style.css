@@ -1,0 +1,49 @@
+:root {
+  color-scheme: dark;
+  --cream: #f6e9d2;
+  --ink: #1d1a17;
+  --red: #c22e22;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: var(--ink);
+  color: var(--cream);
+  font: 500 16px/1.4 system-ui, sans-serif;
+  user-select: none;
+}
+#scene { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+#start {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 16px;
+  padding: calc(28px + env(safe-area-inset-top)) 20px calc(28px + env(safe-area-inset-bottom));
+}
+#start h1 { margin: 0; font-size: clamp(40px, 12vw, 96px); line-height: 1; }
+#start p { margin: 0; max-width: 24em; }
+#start button {
+  min-height: 56px;
+  max-width: 360px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--red);
+  color: var(--cream);
+  font: 700 20px system-ui, sans-serif;
+  cursor: pointer;
+}
+#lang { display: flex; gap: 8px; }
+#lang button {
+  min-height: 44px;
+  min-width: 44px;
+  border: 1px solid var(--cream);
+  border-radius: 4px;
+  background: none;
+  color: var(--cream);
+  cursor: pointer;
+}
+#lang button[aria-pressed='true'] { background: var(--cream); color: var(--ink); }
